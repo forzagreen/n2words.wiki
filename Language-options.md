@@ -1,4 +1,4 @@
-## Example
+## Usage
 
 ```js
 n2words(-100, {
