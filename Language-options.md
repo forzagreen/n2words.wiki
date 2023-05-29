@@ -7,11 +7,13 @@ n2words(-100, {
 })
 ```
 
-## `nl`
+## Language specific options
+
+### `nl`
 
 * `includeOptionalAnd` (default `false`)
 * `noHundredsPair` (default `false`)
 
-## `tr`
+### `tr`
 
 * `dropSpaces` (default `false`)
