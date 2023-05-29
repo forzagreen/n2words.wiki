@@ -16,4 +16,3 @@ import('n2words/lib/n2words.mjs').then(n2words => {
 ```
 
 ### Browser (Not Supported)
-****
