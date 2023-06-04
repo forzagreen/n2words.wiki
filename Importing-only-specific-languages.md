@@ -7,7 +7,7 @@ Each language file is designed to run independently and thus you can include onl
 ### English only
 
 ```js
-import n2words from 'n2words/i18n/EN'
+import n2words from 'n2words/i18n/en.js'
 
 n2words(100)
 ```
@@ -15,7 +15,7 @@ n2words(100)
 ### Arabic only
 
 ```js
-import n2words from 'n2words/i18n/AR'
+import n2words from 'n2words/i18n/ar.js'
 
 n2words(100)
 ```
@@ -23,8 +23,8 @@ n2words(100)
 ### English and Spanish
 
 ```js
-import n2wordsEN from 'n2words/i18n/EN'
-import n2wordsES from 'n2words/i18n/ES'
+import n2wordsEN from 'n2words/i18n/en.js'
+import n2wordsES from 'n2words/i18n/es.js'
 
 n2wordsEN(100)
 n2wordsES(100)
