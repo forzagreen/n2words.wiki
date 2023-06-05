@@ -27,7 +27,7 @@ console.log(n2words(100)) // "one hundred"
   "compilerOptions": {
     "target": "ES6",
     "module": "CommonJS",
-    "moduleResolution": "node16",
+    "moduleResolution": "nodenext",
   },
 }
 
