@@ -34,7 +34,7 @@ console.log(n2words(100)) // "one hundred"
 ```
 
 ```ts
-import('n2words/i18n/EN.js').then(({default: n2words}) => {
+import('n2words/i18n/en.js').then(({default: n2words}) => {
     console.log(n2words(100)) // "one hundred"
 })
 ```
