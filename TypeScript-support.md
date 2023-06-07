@@ -1,6 +1,6 @@
-## Description
+# Importing
 
-Adding `"moduleResolution": "node16"` or `"moduleResolution": "nodenext"` to your `tsconfig.json` will stop the transform from `import()` to `require()`.
+If you are having trouble try adding `"moduleResolution": "node16"` or `"moduleResolution": "nodenext"` to your `tsconfig.json`.
 
 ## ESM
 
@@ -39,6 +39,10 @@ import('n2words/i18n/en.js').then(({default: n2words}) => {
 })
 ```
 
-## Minimal Testing Repo
+# Typings
+
+We offer generated typings within our NPM package. There is no need to create your own or use `// @ts-ignore` anymore. If you are having trouble with any of the typings feel free to open an issue here on GitHub and we'll be sure to resolve it.
+
+# Minimal Testing Repo
 
 I've created a minimal test repo so I can proactively monitor the state of importing in TypeScript. [You can check it out here](https://github.com/TylerVigario/n2words-typescript-test).
