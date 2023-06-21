@@ -12,7 +12,7 @@ n2words(-100, {
 ### `nl`
 
 * `includeOptionalAnd` (default `false`)
-* `noHundredsPair` (default `false`)
+* `noHundredPairs` (default `false`)
 
 ### `tr`
 
