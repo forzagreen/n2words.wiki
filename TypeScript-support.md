@@ -1,6 +1,6 @@
 # Importing
 
-If you are having trouble try adding `"moduleResolution": "node16"` or `"moduleResolution": "nodenext"` to your `tsconfig.json`.
+Use `"moduleResolution": "node16"` or `"moduleResolution": "nodenext"` in your `tsconfig.json`.
 
 ## ESM
 
