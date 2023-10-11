@@ -8,7 +8,7 @@ Use `"moduleResolution": "node16"` or `"moduleResolution": "nodenext"` in your `
 {
   "compilerOptions": {
     "target": "ES6",
-    "module": "ESNext",
+    "module": "NodeNext",
     "moduleResolution": "nodenext",
   },
 }
@@ -26,7 +26,7 @@ console.log(n2words(100)) // "one hundred"
 {
   "compilerOptions": {
     "target": "ES6",
-    "module": "CommonJS",
+    "module": "NodeNext",
     "moduleResolution": "nodenext",
   },
 }
