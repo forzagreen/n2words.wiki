@@ -3,7 +3,7 @@
 ### One language
 
 ```js
-npm run test -- -- --lang en
+npm run test -- -- --match="en"
 ```
 
 ## Benchmark
