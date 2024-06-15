@@ -1,21 +1,24 @@
+## From fork
+
 ### Make sure you have the latest upstream
 
 1. `git fetch upstream`
-1. `git reset --hard upstream/master`
+1. `git merge upstream/master`
 
 ### Bump version
 
 1. Update the version number in the _package.json_
 1. `npm update`
-1. `git add .`
+1. `git add package.json`
+1. `git add package-lock.json`
 1. `git commit -m "Bump to v1.21.0"`
 1. `git push -u upstream master`
 
 ### Update fork
 
 1. `git fetch upstream`
-1. `git reset --hard upstream/master`
-1. `git push --force`
+1. `git merge upstream/master`
+1. `git push`
 
 ### Create git tag
 
@@ -30,4 +33,3 @@
 1. _Generate release notes_
 1. Add `dist.7z` to release assets
 1. Publish
-
