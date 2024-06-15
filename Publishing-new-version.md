@@ -2,7 +2,6 @@
 
 1. `git fetch upstream`
 1. `git reset --hard upstream/master`
-1. `git push --force`
 
 ### Bump version
 
