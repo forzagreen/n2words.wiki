@@ -1,5 +1,3 @@
-## Steps
-
 ### Make sure you have the latest upstream
 
 1. `git fetch upstream`
