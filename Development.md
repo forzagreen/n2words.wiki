@@ -1,4 +1,10 @@
-## Tests
+# Tests
+
+## Unit Tests
+
+```js
+npm run test
+```
 
 ### One language
 
@@ -6,12 +12,21 @@
 npm run test -- -- --match="en"
 ```
 
-## Benchmark
+## Browser Test
+```js
+npm run test:web
+```
 
-### One language (value optional)
+# Benchmark
 
 ```js
-npm run bench -- --lang en --value 1
+npm run bench
+```
+
+### One language
+
+```js
+npm run bench -- --lang en
 ```
 
 ### Custom value
