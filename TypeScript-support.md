@@ -41,8 +41,8 @@ import('n2words/i18n/en.js').then(({default: n2words}) => {
 
 # Typings
 
-We offer generated typings within our NPM package. There is no need to create your own or use `// @ts-ignore` anymore. If you are having trouble with any of the typings feel free to open an issue here on GitHub and we'll be sure to resolve it.
+We offer generated typings within our NPM package. There is no need to create your own or use `// @ts-ignore` anymore. If you are having trouble with any typings, open an issue here on GitHub; we'll be sure to fix it.
 
 # Example Repo
 
-[I've created a minimal test repo so I can proactively monitor the state of importing in TypeScript.](https://github.com/TylerVigario/n2words-typescript-test).
+[I've created a minimal test repo to proactively monitor the state of importing in TypeScript](https://github.com/TylerVigario/n2words-typescript-test).
