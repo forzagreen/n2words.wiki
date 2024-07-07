@@ -34,3 +34,21 @@ npm run bench -- --lang en
 ```js
 npm run bench -- --value 1
 ```
+
+# Lint
+
+```js
+npm run lint
+```
+
+## Lint JavaScript
+
+```js
+npm run lint:js
+```
+
+## Lint Markdown
+
+```js
+npm run lint:md
+```
