@@ -1,1 +1,1 @@
-* [Importing only specific languages](https://github.com/forzagreen/n2words/wiki/Importing-only-specific-languages)
+n2words
